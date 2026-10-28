@@ -28,14 +28,14 @@ In the codebase, frecency state is tracked, persisted, and queried via the `Frec
 
 ```mermaid
 graph TD
-    "UserAction" --> ["ClientMessage:activate"]
-    ["ClientMessage:activate"] --> ["attachSearchService"]
-    ["attachSearchService"] --> ["Frecency.record"]
-    ["Frecency.record"] --> "PersistenceStore"
-    "SearchQuery" --> ["SearchEngine.search"]
-    ["SearchEngine.search"] --> ["rank"]
-    "Frecency" --> ["rank"]
-    ["rank"] --> "SortedResultList"
+    UserAction["UserAction"] --> ClientMessage_activate["ClientMessage:activate"]
+    ClientMessage_activate["ClientMessage:activate"] --> attachSearchService["attachSearchService"]
+    attachSearchService["attachSearchService"] --> Frecency_record["Frecency.record"]
+    Frecency_record["Frecency.record"] --> PersistenceStore["PersistenceStore"]
+    SearchQuery["SearchQuery"] --> SearchEngine_search["SearchEngine.search"]
+    SearchEngine_search["SearchEngine.search"] --> rank["rank"]
+    Frecency["Frecency"] --> rank["rank"]
+    rank["rank"] --> SortedResultList["SortedResultList"]
 ```
 *Diagram 1: Frecency scoring and recording lifecycle bridging user actions to ranking logic.*
 
@@ -71,12 +71,12 @@ Because providers execute concurrently with disparate performance characteristic
 
 ```mermaid
 graph TD
-    "UserQuery" --> ["SearchEngine.search"]
-    ["SearchEngine.search"] --> ["ProviderA.query"]
-    ["SearchEngine.search"] --> ["ProviderB.query"]
-    ["ProviderA.query"] -->|"Emit Batch A"| ["attachSearchService"]
-    ["ProviderB.query"] -->|"Emit Batch B"| ["attachSearchService"]
-    ["attachSearchService"] -->|"ServerMessage:batch"| "RendererUI"
+    UserQuery["UserQuery"] --> SearchEngine_search["SearchEngine.search"]
+    SearchEngine_search["SearchEngine.search"] --> ProviderA_query["ProviderA.query"]
+    SearchEngine_search["SearchEngine.search"] --> ProviderB_query["ProviderB.query"]
+    ProviderA_query["ProviderA.query"] -->|"Emit Batch A"| attachSearchService["attachSearchService"]
+    ProviderB_query["ProviderB.query"] -->|"Emit Batch B"| attachSearchService["attachSearchService"]
+    attachSearchService["attachSearchService"] -->|"ServerMessage:batch"| RendererUI["RendererUI"]
 ```
 *Diagram 2: Concurrent provider batch streaming data flow.*
 
@@ -132,10 +132,10 @@ Because the search worker (`utilityProcess`) runs sandboxed and cannot access de
 
 ```mermaid
 graph TD
-    "SearchWorker" -->|"effect('copy', text)"| ["parentPort.postMessage"]
-    ["parentPort.postMessage"] --> "MainProcess"
-    "MainProcess" -->|"clipboard.writeText"| "SystemOS"
-    "MainProcess" -->|"resolver / reply"| "SearchWorker"
+    SearchWorker["SearchWorker"] -->|"effect('copy', text)"| parentPort_postMessage["parentPort.postMessage"]
+    parentPort_postMessage["parentPort.postMessage"] --> MainProcess["MainProcess"]
+    MainProcess["MainProcess"] -->|"clipboard.writeText"| SystemOS["SystemOS"]
+    MainProcess["MainProcess"] -->|"resolver / reply"| SearchWorker["SearchWorker"]
 ```
 *Diagram 3: Effects IPC communication flow between search worker and main process.*
 

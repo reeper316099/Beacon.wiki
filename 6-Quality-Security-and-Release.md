@@ -37,8 +37,9 @@ graph TD
         Build --> E2E["Playwright E2E Driver"]
     end
 
-    Sources: docs/CONTRIBUTING-DEV.md:5-14, .github/workflows/ci.yml:8-49
 ```
+
+Sources: [docs/CONTRIBUTING-DEV.md:5-14](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md#L5-L14), [.github/workflows/ci.yml:8-49](https://github.com/reeper316099/Beacon/blob/main/.github/workflows/ci.yml#L8-L49)
 
 ---
 
@@ -87,8 +88,9 @@ graph TD
         Win & Mac & Lin --> Pub["GitHub Release with SHA256SUMS.txt"]
     end
 
-    Sources: docs/CONTRIBUTING-DEV.md:31-34, docs/RELEASE_NOTES.md:1-17
 ```
+
+Sources: [docs/CONTRIBUTING-DEV.md:31-34](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md#L31-L34), [docs/RELEASE_NOTES.md:1-17](https://github.com/reeper316099/Beacon/blob/main/docs/RELEASE_NOTES.md#L1-L17)
 
 For details, see [Build and Release Pipeline](6.4-Build-and-Release-Pipeline).
 

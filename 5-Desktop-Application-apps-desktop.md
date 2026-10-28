@@ -18,24 +18,24 @@ This page provides a high-level overview of the desktop application architecture
 
 ```mermaid
 graph TD
-    sub-graph-main["Main Process"]
+    subgraph main["Main Process"]
         MainIndex["apps/desktop/src/main/index.ts"]
         Api["startApi()"]
         Clipboard["watchClipboard()"]
         Hotkeys["ItemHotkeys"]
     end
 
-    sub-graph-worker["Search Worker Process"]
+    subgraph worker["Search Worker Process"]
         UtilityProc["utilityProcess worker"]
         Providers["Providers & Indexes"]
     end
 
-    sub-graph-renderer["Renderer UI"]
+    subgraph renderer["Renderer UI"]
         RendererApp["Launcher App.tsx"]
         ZustandStore["Zustand State Store"]
     end
 
-    sub-graph-bridge["Preload & API"]
+    subgraph bridge["Preload & API"]
         Preload["contextBridge / BeaconApi"]
     end
 
