@@ -47,7 +47,7 @@ graph TD
 
     classDef default stroke:#000,fill:none;
 ```
-*Sources: `apps/desktop/package.json:1-41`, `apps/desktop/src/main/index.ts:18-72`*
+*Sources: [apps/desktop/package.json:1-41](https://github.com/reeper316099/Beacon/blob/main/apps/desktop/package.json#L1-L41), [apps/desktop/src/main/index.ts:18-72](https://github.com/reeper316099/Beacon/blob/main/apps/desktop/src/main/index.ts#L18-L72)*
 
 ---
 
@@ -57,7 +57,7 @@ The Electron main process manages the native OS lifecycle, window creation and p
 
 For deep technical details, window lifecycle specifics, settings persistence schemas, and CLI binding, see [Main Process](5.1-Main-Process).
 
-*Sources: `apps/desktop/src/main/index.ts:1-187`*
+*Sources: [apps/desktop/src/main/index.ts:1-187](https://github.com/reeper316099/Beacon/blob/main/apps/desktop/src/main/index.ts#L1-L187)*
 
 ---
 
@@ -67,7 +67,7 @@ To ensure the user interface remains completely fluid and responsive, CPU-intens
 
 For details on index stores, concurrent provider execution, and effects IPC, see [Search Worker Process](5.2-Search-Worker-Process).
 
-*Sources: `apps/desktop/src/main/index.ts:18-70`*
+*Sources: [apps/desktop/src/main/index.ts:18-70](https://github.com/reeper316099/Beacon/blob/main/apps/desktop/src/main/index.ts#L18-L70)*
 
 ---
 
@@ -77,7 +77,7 @@ The application enforces strict Electron security boundaries by disabling Node.j
 
 For details on context bridge exposure, channel maps, and typings, see [Preload Bridge and BeaconApi](5.3-Preload-Bridge-and-BeaconApi).
 
-*Sources: `apps/desktop/package.json:1-30`*
+*Sources: [apps/desktop/package.json:1-30](https://github.com/reeper316099/Beacon/blob/main/apps/desktop/package.json#L1-L30)*
 
 ---
 
@@ -95,10 +95,10 @@ graph TD
 
     classDef default stroke:#000,fill:none;
 ```
-*Sources: `apps/desktop/package.json:12-30`*
+*Sources: [apps/desktop/package.json:12-30](https://github.com/reeper316099/Beacon/blob/main/apps/desktop/package.json#L12-L30)*
 
 For complete UI component hierarchies, theme engines, and state management patterns, see [Renderer UI](5.4-Renderer-UI).
 
-*Sources: `apps/desktop/package.json:12-30`*
+*Sources: [apps/desktop/package.json:12-30](https://github.com/reeper316099/Beacon/blob/main/apps/desktop/package.json#L12-L30)*
 
 ---

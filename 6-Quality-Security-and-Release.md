@@ -25,7 +25,7 @@ For detailed information on specific subsystems, refer to the child pages:
 
 ## Overview of Quality & Release Workflow
 
-Beacon's quality and release architecture relies on automated local and continuous integration checks defined in `.github/workflows/ci.yml` and `docs/CONTRIBUTING-DEV.md`. Developers rely on a standardized set of scripts (`npm run dev`, `npm test`, `npm run lint`, `npm run typecheck`, `npm run guard`, `npm run bench`, `npm run e2e`) to ensure correctness [docs/CONTRIBUTING-DEV.md:5-14](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md#L5-L14).
+Beacon's quality and release architecture relies on automated local and continuous integration checks defined in [.github/workflows/ci.yml](https://github.com/reeper316099/Beacon/blob/main/.github/workflows/ci.yml) and [docs/CONTRIBUTING-DEV.md](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md). Developers rely on a standardized set of scripts (`npm run dev`, `npm test`, `npm run lint`, `npm run typecheck`, `npm run guard`, `npm run bench`, `npm run e2e`) to ensure correctness [docs/CONTRIBUTING-DEV.md:5-14](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md#L5-L14).
 
 ```mermaid
 graph TD
@@ -49,7 +49,7 @@ Testing in Beacon spans unit verification, property-based tests, and end-to-end 
 
 For details, see [Testing and E2E Harness](6.1-Testing-and-E2E-Harness).
 
-Sources: `docs/CONTRIBUTING-DEV.md:8-11`, `.github/workflows/ci.yml:27-49`
+Sources: [docs/CONTRIBUTING-DEV.md:8-11](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md#L8-L11), [.github/workflows/ci.yml:27-49](https://github.com/reeper316099/Beacon/blob/main/.github/workflows/ci.yml#L27-L49)
 
 ---
 
@@ -59,7 +59,7 @@ To maintain an instant command-bar experience, Beacon enforces strict performanc
 
 For details, see [Performance Budgets and Benchmarks](6.2-Performance-Budgets-and-Benchmarks).
 
-Sources: `docs/CONTRIBUTING-DEV.md:10`, `docs/CONTRIBUTING-DEV.md:35`
+Sources: [docs/CONTRIBUTING-DEV.md:10](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md#L10), [docs/CONTRIBUTING-DEV.md:35](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md#L35)
 
 ---
 
@@ -69,7 +69,7 @@ Beacon operates under a strict **local-first, no-telemetry, zero-network-call** 
 
 For details, see [Privacy and Repository Guard](6.3-Privacy-and-Repository-Guard).
 
-Sources: `docs/RELEASE_NOTES.md:3`, `docs/CONTRIBUTING-DEV.md:21-26`
+Sources: [docs/RELEASE_NOTES.md:3](https://github.com/reeper316099/Beacon/blob/main/docs/RELEASE_NOTES.md#L3), [docs/CONTRIBUTING-DEV.md:21-26](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md#L21-L26)
 
 ---
 
@@ -94,6 +94,6 @@ Sources: [docs/CONTRIBUTING-DEV.md:31-34](https://github.com/reeper316099/Beacon
 
 For details, see [Build and Release Pipeline](6.4-Build-and-Release-Pipeline).
 
-Sources: `docs/CONTRIBUTING-DEV.md:31-34`, `docs/RELEASE_NOTES.md:1-17`
+Sources: [docs/CONTRIBUTING-DEV.md:31-34](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md#L31-L34), [docs/RELEASE_NOTES.md:1-17](https://github.com/reeper316099/Beacon/blob/main/docs/RELEASE_NOTES.md#L1-L17)
 
 ---
