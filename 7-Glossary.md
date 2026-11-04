@@ -86,7 +86,7 @@ graph TD
 
 ## 5. StableList
 
-**StableList** refers to the UI rendering stability guarantee and reconciliation pattern in the renderer (`apps/desktop/src/renderer/`). It prevents jarring layout shifts and scroll jumps when asynchronous search batches arrive out of order or when index invalidation events trigger a background re-query ([packages/core/src/protocol.ts:127-131](https://github.com/reeper316099/Beacon/blob/main/packages/core/src/protocol.ts#L127-L131)).
+**StableList** refers to the UI rendering stability guarantee and reconciliation pattern in the renderer ([apps/desktop/src/renderer](https://github.com/reeper316099/Beacon/blob/main/apps/desktop/src/renderer)). It prevents jarring layout shifts and scroll jumps when asynchronous search batches arrive out of order or when index invalidation events trigger a background re-query ([packages/core/src/protocol.ts:127-131](https://github.com/reeper316099/Beacon/blob/main/packages/core/src/protocol.ts#L127-L131)).
 
 When data changes under an active query, `SearchEngine.invalidate()` fires an event that forces attached clients to re-run their latest query under the exact same run identifier ([packages/core/src/protocol.ts:127-131](https://github.com/reeper316099/Beacon/blob/main/packages/core/src/protocol.ts#L127-L131)), ensuring smooth DOM reconciliation in the Zustand-managed renderer state.
 
@@ -116,11 +116,11 @@ When a user executes an external script command for the first time or after its 
 
 ## 8. Guard
 
-**Guard** refers to the automated security, privacy, and integrity scanner (`guard.mjs`) executed during development and CI pipelines ([docs/CONTRIBUTING-DEV.md:9, 25](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md#L9)).
+**Guard** refers to the automated security, privacy, and integrity scanner (`guard.mjs`) executed during development and CI pipelines (`docs/CONTRIBUTING-DEV.md:9, 25`).
 
 The guard scanner enforces Beacon's strict zero-telemetry and zero-leakage policies by automatically failing builds if forbidden patterns are detected, including hardcoded home paths, API keys, tracked private fixtures, or telemetry hooks.
 
-**Sources:** [docs/CONTRIBUTING-DEV.md:9, 25](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md#L9), [docs/RELEASE_NOTES.md:3](https://github.com/reeper316099/Beacon/blob/main/docs/RELEASE_NOTES.md#L3)
+**Sources:** [docs/CONTRIBUTING-DEV.md:9](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md#L9), [docs/CONTRIBUTING-DEV.md:25](https://github.com/reeper316099/Beacon/blob/main/docs/CONTRIBUTING-DEV.md#L25), [docs/RELEASE_NOTES.md:3](https://github.com/reeper316099/Beacon/blob/main/docs/RELEASE_NOTES.md#L3)
 
 ---
 
